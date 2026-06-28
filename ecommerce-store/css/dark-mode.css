@@ -1,0 +1,140 @@
+[data-theme="dark"] {
+  --primary: #a29bfe;
+  --primary-hover: #b8b1ff;
+  --primary-light: #6c5ce7;
+  --accent: #fd79a8;
+  --accent-hover: #e84393;
+  --success: #55efc4;
+  --warning: #ffeaa7;
+  --danger: #ff7675;
+  --text-primary: #e9ecef;
+  --text-secondary: #adb5bd;
+  --text-muted: #6c757d;
+  --bg-primary: #1a1a2e;
+  --bg-secondary: #16213e;
+  --bg-tertiary: #0f3460;
+  --border-color: #2a2a4a;
+  --shadow-sm: 0 2px 8px rgba(0,0,0,0.3);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.4);
+  --shadow-lg: 0 8px 32px rgba(0,0,0,0.5);
+  --shadow-xl: 0 16px 48px rgba(0,0,0,0.6);
+}
+
+[data-theme="dark"] .header {
+  border-bottom-color: var(--border-color);
+}
+
+[data-theme="dark"] .header-search input {
+  background: var(--bg-secondary);
+  border-color: var(--border-color);
+}
+
+[data-theme="dark"] .header-search input:focus {
+  background: var(--bg-primary);
+  border-color: var(--primary);
+}
+
+[data-theme="dark"] .product-card {
+  background: var(--bg-primary);
+}
+
+[data-theme="dark"] .product-card-image {
+  background: var(--bg-secondary);
+}
+
+[data-theme="dark"] .filter-btn {
+  background: var(--bg-secondary);
+  border-color: var(--border-color);
+}
+
+[data-theme="dark"] .filter-btn.active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #1a1a2e;
+}
+
+[data-theme="dark"] .sort-select {
+  background: var(--bg-secondary);
+  border-color: var(--border-color);
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .cart-drawer {
+  background: var(--bg-primary);
+}
+
+[data-theme="dark"] .cart-item {
+  background: var(--bg-secondary);
+}
+
+[data-theme="dark"] .modal {
+  background: var(--bg-primary);
+}
+
+[data-theme="dark"] .modal-header {
+  background: var(--bg-primary);
+  border-bottom-color: var(--border-color);
+}
+
+[data-theme="dark"] .modal-image-container {
+  background: var(--bg-secondary);
+}
+
+[data-theme="dark"] .modal-close:hover {
+  background: var(--bg-secondary);
+}
+
+[data-theme="dark"] .qty-btn:hover {
+  background: var(--bg-secondary);
+}
+
+[data-theme="dark"] .quantity-selector {
+  background: var(--bg-secondary);
+}
+
+[data-theme="dark"] .cart-item .qty-btn {
+  background: var(--bg-secondary);
+  border-color: var(--border-color);
+}
+
+[data-theme="dark"] .order-item {
+  background: var(--bg-secondary);
+}
+
+[data-theme="dark"] .compare-floating-bar {
+  background: var(--bg-primary);
+  border-color: var(--border-color);
+}
+
+[data-theme="dark"] .comparison-col {
+  background: var(--bg-secondary);
+}
+
+[data-theme="dark"] .btn-outline {
+  border-color: var(--border-color);
+}
+
+[data-theme="dark"] .modal-overlay {
+  background: rgba(0,0,0,0.8);
+}
+
+[data-theme="dark"] .skeleton-image,
+[data-theme="dark"] .skeleton-badge,
+[data-theme="dark"] .skeleton-line,
+[data-theme="dark"] .skeleton-stars,
+[data-theme="dark"] .skeleton-btn {
+  background: var(--bg-tertiary);
+}
+
+[data-theme="dark"] .skeleton-image::after,
+[data-theme="dark"] .skeleton-badge::after,
+[data-theme="dark"] .skeleton-line::after,
+[data-theme="dark"] .skeleton-stars::after,
+[data-theme="dark"] .skeleton-btn::after {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.08) 50%,
+    transparent 100%
+  );
+}

@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Commerce Product Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/skeleton.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dark-mode.css">
+  <script>document.documentElement.setAttribute('data-theme',localStorage.getItem('ecommerce_theme')||'light')</script>
+</head>
+<body>
+  <div id="app">
+    <!-- Header -->
+    <header class="header" id="header">
+      <div class="header-container">
+        <button class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation menu">
+          <i class="fas fa-bars"></i>
+        </button>
+        <a href="#" class="logo" id="logo">
+          <i class="fas fa-store"></i>
+          <span>ShopCart</span>
+        </a>
+        <div class="header-search" id="headerSearch">
+          <i class="fas fa-search search-icon"></i>
+          <input type="text" id="searchInput" placeholder="Search products..." autocomplete="off">
+          <button class="search-clear" id="searchClear" aria-label="Clear search">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+        <nav class="nav-links" id="navLinks">
+          <a href="#" class="nav-link active">Home</a>
+          <a href="#" class="nav-link" id="wishlistNavLink">
+            <i class="fas fa-heart"></i>
+            <span>Wishlist</span>
+            <span class="wishlist-badge" id="wishlistBadge">0</span>
+          </a>
+        </nav>
+        <div class="header-actions">
+          <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+            <i class="fas fa-moon"></i>
+          </button>
+          <button class="cart-btn" id="cartBtn" aria-label="Open shopping cart">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-badge" id="cartBadge">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav-overlay" id="mobileNavOverlay"></div>
+    <div class="mobile-nav" id="mobileNav">
+      <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close navigation">
+        <i class="fas fa-times"></i>
+      </button>
+      <div class="mobile-search">
+        <i class="fas fa-search"></i>
+        <input type="text" id="mobileSearchInput" placeholder="Search products..." autocomplete="off">
+      </div>
+      <a href="#" class="mobile-nav-link active">Home</a>
+      <a href="#" class="mobile-nav-link" id="mobileWishlistLink">
+        <i class="fas fa-heart"></i> Wishlist (<span id="mobileWishlistCount">0</span>)
+      </a>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content" id="mainContent">
+      <!-- Skeleton Loading -->
+      <section class="skeleton-section" id="skeletonSection">
+        <div class="skeleton-header">
+          <div class="skeleton-line skeleton-line-short"></div>
+        </div>
+        <div class="product-grid" id="skeletonGrid">
+          <div class="skeleton-card">
+            <div class="skeleton-image"></div>
+            <div class="skeleton-content">
+              <div class="skeleton-badge"></div>
+              <div class="skeleton-line"></div>
+              <div class="skeleton-line skeleton-line-medium"></div>
+              <div class="skeleton-stars"></div>
+              <div class="skeleton-price-row">
+                <div class="skeleton-line skeleton-line-short"></div>
+                <div class="skeleton-btn"></div>
+              </div>
+            </div>
+          </div>
+          <div class="skeleton-card">
+            <div class="skeleton-image"></div>
+            <div class="skeleton-content">
+              <div class="skeleton-badge"></div>
+              <div class="skeleton-line"></div>
+              <div class="skeleton-line skeleton-line-medium"></div>
+              <div class="skeleton-stars"></div>
+              <div class="skeleton-price-row">
+                <div class="skeleton-line skeleton-line-short"></div>
+                <div class="skeleton-btn"></div>
+              </div>
+            </div>
+          </div>
+          <div class="skeleton-card">
+            <div class="skeleton-image"></div>
+            <div class="skeleton-content">
+              <div class="skeleton-badge"></div>
+              <div class="skeleton-line"></div>
+              <div class="skeleton-line skeleton-line-medium"></div>
+              <div class="skeleton-stars"></div>
+              <div class="skeleton-price-row">
+                <div class="skeleton-line skeleton-line-short"></div>
+                <div class="skeleton-btn"></div>
+              </div>
+            </div>
+          </div>
+          <div class="skeleton-card">
+            <div class="skeleton-image"></div>
+            <div class="skeleton-content">
+              <div class="skeleton-badge"></div>
+              <div class="skeleton-line"></div>
+              <div class="skeleton-line skeleton-line-medium"></div>
+              <div class="skeleton-stars"></div>
+              <div class="skeleton-price-row">
+                <div class="skeleton-line skeleton-line-short"></div>
+                <div class="skeleton-btn"></div>
+              </div>
+            </div>
+          </div>
+          <div class="skeleton-card">
+            <div class="skeleton-image"></div>
+            <div class="skeleton-content">
+              <div class="skeleton-badge"></div>
+              <div class="skeleton-line"></div>
+              <div class="skeleton-line skeleton-line-medium"></div>
+              <div class="skeleton-stars"></div>
+              <div class="skeleton-price-row">
+                <div class="skeleton-line skeleton-line-short"></div>
+                <div class="skeleton-btn"></div>
+              </div>
+            </div>
+          </div>
+          <div class="skeleton-card">
+            <div class="skeleton-image"></div>
+            <div class="skeleton-content">
+              <div class="skeleton-badge"></div>
+              <div class="skeleton-line"></div>
+              <div class="skeleton-line skeleton-line-medium"></div>
+              <div class="skeleton-stars"></div>
+              <div class="skeleton-price-row">
+                <div class="skeleton-line skeleton-line-short"></div>
+                <div class="skeleton-btn"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Error State -->
+      <section class="error-section" id="errorSection">
+        <div class="error-content">
+          <i class="fas fa-exclamation-triangle error-icon"></i>
+          <h2>Failed to Load Products</h2>
+          <p>Something went wrong while fetching products. Please check your connection and try again.</p>
+          <button class="btn btn-primary" id="retryBtn">
+            <i class="fas fa-redo"></i> Try Again
+          </button>
+        </div>
+      </section>
+
+      <!-- Product Section -->
+      <section class="product-section" id="productSection">
+        <div class="product-section-header">
+          <div class="product-count" id="productCount">Showing 0 products</div>
+          <div class="filter-bar" id="filterBar">
+            <div class="category-filters" id="categoryFilters">
+              <button class="filter-btn active" data-category="all">All</button>
+            </div>
+            <div class="sort-filter">
+              <select id="sortSelect" class="sort-select">
+                <option value="default">Default</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="rating">Rating: Best First</option>
+                <option value="name">Name: A to Z</option>
+              </select>
+              <button class="btn btn-sm btn-outline" id="clearFiltersBtn" title="Clear all filters">
+                <i class="fas fa-times"></i> Clear All
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+        <div class="load-more-container" id="loadMoreContainer">
+          <button class="btn btn-outline" id="loadMoreBtn">
+            <i class="fas fa-plus"></i> Load More
+          </button>
+        </div>
+        <div class="compare-floating-bar" id="compareBar"></div>
+        <!-- Empty State -->
+        <div class="empty-state" id="emptyState">
+          <i class="fas fa-search empty-icon"></i>
+          <h3>No products found</h3>
+          <p>No products match your current filters. Try adjusting your search or category.</p>
+          <button class="btn btn-primary" id="clearFiltersFromEmpty">
+            <i class="fas fa-times"></i> Clear All Filters
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+      <div class="cart-drawer-header">
+        <h2><i class="fas fa-shopping-cart"></i> Your Cart</h2>
+        <button class="cart-close" id="cartClose" aria-label="Close cart">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="cart-drawer-body" id="cartBody">
+        <div class="cart-empty" id="cartEmpty">
+          <i class="fas fa-shopping-bag cart-empty-icon"></i>
+          <h3>Your cart is empty</h3>
+          <p>Looks like you haven't added anything yet.</p>
+          <button class="btn btn-primary" id="continueShoppingBtn">
+            <i class="fas fa-arrow-left"></i> Continue Shopping
+          </button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+      </div>
+      <div class="cart-drawer-footer" id="cartFooter">
+        <div class="cart-subtotal">
+          <span>Subtotal</span>
+          <span class="cart-total" id="cartTotal">$0.00</span>
+        </div>
+        <button class="btn btn-primary btn-block" id="checkoutBtn">
+          <i class="fas fa-lock"></i> Checkout
+        </button>
+      </div>
+    </aside>
+
+    <!-- Product Detail Modal -->
+    <div class="modal-overlay" id="productModal"></div>
+    <div class="modal" id="productModalContent" role="dialog" aria-label="Product details">
+      <div class="modal-header">
+        <button class="modal-close" id="modalClose" aria-label="Close modal">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <div class="modal-image-container">
+          <img id="modalImage" src="" alt="Product image">
+        </div>
+        <div class="modal-info">
+          <h2 id="modalTitle"></h2>
+          <div class="modal-badge-container">
+            <span class="badge" id="modalCategory"></span>
+          </div>
+          <div class="modal-rating" id="modalRating"></div>
+          <p class="modal-price" id="modalPrice"></p>
+          <p class="modal-description" id="modalDescription"></p>
+          <div class="modal-actions">
+            <div class="quantity-selector">
+              <button class="qty-btn" id="modalQtyMinus" aria-label="Decrease quantity">
+                <i class="fas fa-minus"></i>
+              </button>
+              <span class="qty-value" id="modalQtyValue">1</span>
+              <button class="qty-btn" id="modalQtyPlus" aria-label="Increase quantity">
+                <i class="fas fa-plus"></i>
+              </button>
+            </div>
+            <button class="btn btn-primary btn-add-cart" id="modalAddToCart">
+              <i class="fas fa-cart-plus"></i> Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Order Confirmation Modal -->
+    <div class="modal-overlay" id="orderModal"></div>
+    <div class="modal modal-order" id="orderModalContent" role="dialog" aria-label="Order confirmation">
+      <div class="modal-header">
+        <h2><i class="fas fa-check-circle"></i> Order Confirmed!</h2>
+        <button class="modal-close" id="orderModalClose" aria-label="Close order confirmation">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="order-items" id="orderItems"></div>
+        <div class="order-total">
+          <span>Total</span>
+          <span id="orderTotal">$0.00</span>
+        </div>
+        <button class="btn btn-primary btn-block" id="orderContinueBtn">
+          <i class="fas fa-arrow-left"></i> Continue Shopping
+        </button>
+      </div>
+    </div>
+
+    <!-- Comparison Modal -->
+    <div class="modal-overlay" id="compareModalOverlay"></div>
+    <div class="modal modal-compare" id="compareModalContent" role="dialog" aria-label="Product comparison">
+      <div class="modal-header">
+        <h2><i class="fas fa-balance-scale"></i> Product Comparison</h2>
+        <button class="modal-close" id="compareModalClose" aria-label="Close comparison">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="comparison-grid" id="comparisonGrid"></div>
+      </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast-container" id="toastContainer"></div>
+  </div>
+
+  <script src="js/api.js" defer></script>
+  <script src="js/products.js" defer></script>
+  <script src="js/filters.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/ui.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
